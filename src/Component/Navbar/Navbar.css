@@ -1,0 +1,7 @@
+.ul {
+  display: flex;
+  list-style: none;
+  font-size: 19px;
+  text-shadow: 3px 3px 3px rgb(164, 160, 160);
+  gap: 40px;
+}
